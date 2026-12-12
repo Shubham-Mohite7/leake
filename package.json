@@ -1,0 +1,10 @@
+{
+  "name": "leake",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source matchmaking for startups, investors, and in-kind contributors",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "demo": "node examples/demo.js", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
