@@ -10,6 +10,8 @@ Both forms use public GitHub issues and require a GitHub account. Share public h
 
 ## Website
 
+**Live site: https://leake.vercel.app/**
+
 Hosting: Vercel. The tracked `vercel.json` builds the static site into `dist/`. No runtime secrets or database are required.
 
 The `site/` directory contains Leake’s responsive landing page with a matching demo and links to the public waitlist and team forms. Build with `npm run build`; serve `dist/` with a static HTTP server.
