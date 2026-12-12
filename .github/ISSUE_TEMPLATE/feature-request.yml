@@ -1,0 +1,29 @@
+name: Request a feature
+description: Propose an improvement for Leake.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use public handles and links; leave out private contact details, credentials, confidential documents, and investment terms.
+  - type: input
+    id: summary
+    attributes:
+      label: Feature summary
+      description: Give your idea a short name.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: Who needs this, and what is difficult today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: Describe the behavior you would like to see.
+    validations:
+      required: true

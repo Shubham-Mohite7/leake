@@ -50,3 +50,12 @@ Match scores currently measure tag coverage only. They do not assess investment 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Community and progress
+
+- [Product timeline](https://leake.vercel.app/#timeline)
+- [Report an issue](https://github.com/Yonas143/leake/issues/new?template=bug-report.yml)
+- [Request a feature](https://github.com/Yonas143/leake/issues/new?template=feature-request.yml)
+- [Become a partner](https://github.com/Yonas143/leake/issues/new?template=partner.yml)
+
+GitHub issues are public. Partnership interest creates no agreement or commitment. Timeline entries are maintained in `site/index.html`; link shipped milestones to commits and keep planned items separate. Vercel is connected to this repository's `main` branch.

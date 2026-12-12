@@ -1,0 +1,29 @@
+name: Report an issue
+description: Tell us what is broken or confusing.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use public handles and links; leave out private contact details, credentials, confidential documents, and investment terms.
+  - type: input
+    id: page
+    attributes:
+      label: Page or feature
+      description: Where did you encounter the problem?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do, what happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      description: For example, Safari on iPhone or Chrome on Windows.
+    validations:
+      required: true

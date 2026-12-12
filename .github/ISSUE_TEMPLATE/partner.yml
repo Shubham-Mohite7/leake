@@ -1,0 +1,39 @@
+name: Become a partner
+description: Explore a partnership or in-kind contribution.
+title: "[Partner]: "
+labels: [partnership]
+body:
+  - type: markdown
+    attributes:
+      value: This issue is public. Use public handles and links; leave out private contact details, credentials, confidential documents, and investment terms.
+  - type: markdown
+    attributes:
+      value: This records interest only. It does not create a partnership, financial commitment, endorsement, or agreement. Maintainers can reply here to discuss next steps.
+  - type: input
+    id: organization
+    attributes:
+      label: Public organization or project name
+      description: Use a name you are comfortable publishing.
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Public website or profile
+      description: A public link where we can learn more.
+    validations:
+      required: true
+  - type: textarea
+    id: offer
+    attributes:
+      label: How would you like to partner?
+      description: Describe your resources, expertise, equipment, workspace, capital connections, or ecosystem support.
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Who could this help?
+      description: Tell us which startups or community needs you want to support.
+    validations:
+      required: true
