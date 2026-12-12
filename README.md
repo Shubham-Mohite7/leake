@@ -4,6 +4,10 @@ Open-source matchmaking for startups, investors, and in-kind contributors.
 
 Leake connects startup needs with capital, equipment, workspace, software development, professional services, and mentorship.
 
+[Join the waitlist](https://github.com/Yonas143/leake/issues/new?template=waitlist.yml) · [Join the team](https://github.com/Yonas143/leake/issues/new?template=join-team.yml)
+
+Both forms use public GitHub issues and require a GitHub account. Share public handles only. Waitlist entries record interest; team submissions do not promise employment, compensation, equity, or access. Follow your issue for replies and updates.
+
 ## Current status
 
 Early starter: a working, explainable matching engine and fictional example profiles. Registration, the web interface, persistent profiles, and in-app collaboration are planned and are not implemented yet.

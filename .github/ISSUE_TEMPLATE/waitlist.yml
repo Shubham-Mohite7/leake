@@ -1,0 +1,49 @@
+name: Join the Leake waitlist
+description: Register your interest as a startup, investor, or in-kind contributor.
+title: "[Waitlist]: "
+labels: [waitlist]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Join the early Leake community. A GitHub account is required.
+        **This submission is public.** Use a public name or handle. Do not include email addresses, phone numbers, private pitch decks, financial documents, or confidential terms.
+        This records interest; it does not create an account, guarantee early access, or commit anyone to an investment. Updates will be posted on this issue; use GitHub's Subscribe control to follow them.
+  - type: input
+    id: public-name
+    attributes:
+      label: Public name or project
+      placeholder: Your public handle or startup name
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: How would you use Leake?
+      options:
+        - Startup founder
+        - Investor
+        - In-kind contributor
+        - Ecosystem partner
+        - Exploring
+    validations:
+      required: true
+  - type: textarea
+    id: interests
+    attributes:
+      label: What are you looking for or offering?
+      description: Share a short public summary, such as mentorship, equipment, workspace, software development, or funding connections.
+    validations:
+      required: true
+  - type: input
+    id: public-link
+    attributes:
+      label: Public project or portfolio link (optional)
+      placeholder: https://
+  - type: checkboxes
+    id: public-consent
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand this issue is public and have excluded private contact details and confidential information.
+          required: true

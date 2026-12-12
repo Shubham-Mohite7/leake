@@ -1,0 +1,55 @@
+name: Join the Leake team
+description: Express interest in helping build Leake.
+title: "[Team]: "
+labels: [team-interest]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Help build open-source startup and investor matchmaking.
+        **This is a public expression of interest, not a job offer or an application for repository access.** No compensation, equity, role, or access is promised. Any future terms must be agreed separately.
+        Use public handles and portfolio links. Do not post a CV with private details, email addresses, phone numbers, or confidential client work. We can discuss next steps in this issue.
+  - type: input
+    id: public-name
+    attributes:
+      label: Public name or handle
+    validations:
+      required: true
+  - type: dropdown
+    id: focus
+    attributes:
+      label: Where would you like to contribute?
+      options:
+        - Product and startup research
+        - Design and user experience
+        - Frontend development
+        - Backend and authentication
+        - Matching and in-kind contribution models
+        - Testing and accessibility
+        - Documentation and community
+    validations:
+      required: true
+  - type: textarea
+    id: contribution
+    attributes:
+      label: What would you like to help with?
+      description: Tell us about your relevant experience and a first contribution you would like to make.
+    validations:
+      required: true
+  - type: input
+    id: portfolio
+    attributes:
+      label: Public GitHub or portfolio link (optional)
+      placeholder: https://
+  - type: input
+    id: availability
+    attributes:
+      label: Availability (optional)
+      description: A rough contribution schedule, with no commitment required.
+  - type: checkboxes
+    id: public-consent
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand this submission is public and does not guarantee a role, compensation, equity, or repository access.
+          required: true
